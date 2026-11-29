@@ -13,6 +13,10 @@
 
 
 
+## 2026-11-29 · claude · core v10 블록
+- lib/prompt-spec.js — core v10(가르마 · 머리 길이 칸) 블록. 이 공방 표에 없는 열쇠는 들이지 않아 지시문은 그대로
+- prompt.html — ?v=hair10
+
 ## 2026-11-29 · claude · core v9 블록
 - lib/prompt-spec.js — core v9(외형 문구 늘리기 — 새 값 · 광대 · 눈 간격 · 눈매 디테일) 블록. 이 공방 표에 없는 열쇠는 들이지 않아 지시문은 그대로
 - prompt.html — ?v=face9
