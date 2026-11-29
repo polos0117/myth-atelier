@@ -13,6 +13,10 @@
 
 
 
+## 2026-11-29 · claude · core v9 블록
+- lib/prompt-spec.js — core v9(외형 문구 늘리기 — 새 값 · 광대 · 눈 간격 · 눈매 디테일) 블록. 이 공방 표에 없는 열쇠는 들이지 않아 지시문은 그대로
+- prompt.html — ?v=face9
+
 ## 2026-11-29 · claude · core v8 블록
 - lib/prompt-spec.js — core v8 얼굴 낱말 블록(화풍공방 core/v8)
 - prompt.html — ?v=face8 · casual-tree-v2.js ?v=far1(앞서 바뀐 공용 모듈 캐시)
