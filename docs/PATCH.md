@@ -13,6 +13,10 @@
 
 
 
+## 2026-11-30 · claude · core v11 블록
+- lib/prompt-spec.js — core v11(체형 여섯 · 헤어스타일 열둘) 블록. 이 공방 표에 없는 열쇠는 들이지 않아 지시문은 그대로
+- prompt.html — ?v=worldx
+
 ## 2026-11-29 · claude · core v10 블록
 - lib/prompt-spec.js — core v10(가르마 · 머리 길이 칸) 블록. 이 공방 표에 없는 열쇠는 들이지 않아 지시문은 그대로
 - prompt.html — ?v=hair10
