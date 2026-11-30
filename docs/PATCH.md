@@ -13,6 +13,11 @@
 
 
 
+## 2026-11-30 · claude · core v12 — 길고 가는 눈은 뜬 눈으로
+- 사용자 「이거봐봐 완전 못생겼잖아」(GPT 세션 베이징 사이버펑크 · 제갈량 메카 1안 — 긴 홑꺼풀 눈이 실눈 · 눈 감은 웃음으로) → 「응 고쳐서 다시 그리는데 gpt 세션에서도 그려봐야겠어」
+- lib/prompt-spec.js — style-atelier core v12 블록(core/sync.cjs): 눈 monolid_long · fox · phoenix 에 「fully open … not squinting」, half_smile 에 「eyes open」, 인상 decadent 의 heavy-lidded → 뜬 눈
+- prompt.html — prompt-spec.js · look-spec.js ?v=core12
+
 ## 2026-11-30 · claude · core v11 블록
 - lib/prompt-spec.js — core v11(체형 여섯 · 헤어스타일 열둘) 블록. 이 공방 표에 없는 열쇠는 들이지 않아 지시문은 그대로
 - prompt.html — ?v=worldx
