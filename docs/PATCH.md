@@ -13,6 +13,10 @@
 
 
 
+## 2026-12-06 · claude · core v14 — 나이 nineteen(열아홉 성인)
+- 사용자 「성인 나이 지시에 nineteen years old adult 도 만들어줘」
+- lib/prompt-spec.js — style-atelier core v14 블록(나이 nineteen — 이 공방 나이 표엔 열쇠가 없어 글은 그대로), prompt.html ?v=core14
+
 ## 2026-12-02 · claude · core v13 — 갈색 눈(노랗게 그리지 않게)
 - 사용자 「4개공방 눈 색에 노란색이 왜 이렇게 많은거 같아?」 → 「응 대전 먼저 올리고 눈 색 작업해줘」
 - lib/prompt-spec.js — style-atelier core v13 블록: dark_brown 「…, not amber or gold」, hazel 「green-brown, not yellow」(이 공방 표에 있는 열쇠만 덮는다 — 새 열쇠 chestnut_brown · black_brown · soft_brown · grey_brown 은 공방 표에 넣을 때 쓴다)
