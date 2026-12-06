@@ -13,6 +13,10 @@
 
 
 
+## 2026-12-06 · claude · core v15 — 나이 baby_faced(동안)
+- 사용자 「설계표에 19세랑 동안 값도 같이 넣고 기존 이미지 있는것도 포함해서 재분배 시켜줘. 다른 공방도 마찬가지야」
+- lib/prompt-spec.js — style-atelier core v15 블록(나이 baby_faced), prompt.html ?v=core15
+
 ## 2026-12-06 · claude · core v14 — 나이 nineteen(열아홉 성인)
 - 사용자 「성인 나이 지시에 nineteen years old adult 도 만들어줘」
 - lib/prompt-spec.js — style-atelier core v14 블록(나이 nineteen — 이 공방 나이 표엔 열쇠가 없어 글은 그대로), prompt.html ?v=core14
