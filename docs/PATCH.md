@@ -13,6 +13,10 @@
 
 
 
+## 2026-12-09 · claude · 즐겨찾기 removeMany · restore — 공방 모음의 골라서 빼기
+
+- lib/favorites.js — 화풍공방 shared 원본에서 맞춤(sync.cjs). 여러 칸을 한 번에 빼고(한 번 읽고 한 번 쓴다 · 사건 한 번) 되돌리는 removeMany · restore 를 더했다. 허브 favorites.html 「골라서 빼기」 가 쓴다 — 공방 도감 동작은 그대로
+
 ## 2026-12-06 · claude · core v15 — 나이 baby_faced(동안)
 - 사용자 「설계표에 19세랑 동안 값도 같이 넣고 기존 이미지 있는것도 포함해서 재분배 시켜줘. 다른 공방도 마찬가지야」
 - lib/prompt-spec.js — style-atelier core v15 블록(나이 baby_faced), prompt.html ?v=core15
