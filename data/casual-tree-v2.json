@@ -1938,6 +1938,99 @@
   "heritage_shop": [
    "rail_waist",
    "wall"
+  ],
+  "lavender_field": [
+   "chair",
+   "wall",
+   "edge",
+   "floor",
+   "lie"
+  ],
+  "blossom_lane": [
+   "chair",
+   "rail_waist",
+   "edge",
+   "floor"
+  ],
+  "ginkgo_avenue": [
+   "chair",
+   "wall",
+   "edge",
+   "floor"
+  ],
+  "orchard_pick": [
+   "edge",
+   "floor",
+   "lie"
+  ],
+  "vineyard_rows": [
+   "rail_waist",
+   "edge",
+   "floor"
+  ],
+  "lighthouse_cliff": [
+   "chair",
+   "wall",
+   "edge",
+   "floor"
+  ],
+  "harbour_jetty": [
+   "edge",
+   "rail_waist",
+   "floor",
+   "water"
+  ],
+  "rock_pools": [
+   "edge",
+   "floor",
+   "lie",
+   "shallow_water",
+   "water"
+  ],
+  "pottery_studio": [
+   "worktable",
+   "table",
+   "wall",
+   "floor"
+  ],
+  "piano_room": [
+   "chair",
+   "floor",
+   "wall"
+  ],
+  "record_shop": [
+   "rail_waist",
+   "wall",
+   "floor"
+  ],
+  "vintage_shop": [
+   "chair",
+   "rail_waist",
+   "wall",
+   "floor"
+  ],
+  "rooftop_cinema": [
+   "chair",
+   "floor",
+   "lie",
+   "wall",
+   "edge"
+  ],
+  "planetarium": [
+   "chair",
+   "lie",
+   "floor"
+  ],
+  "wine_cellar": [
+   "table",
+   "wall",
+   "floor"
+  ],
+  "candle_workshop": [
+   "worktable",
+   "table",
+   "wall",
+   "floor"
   ]
  },
  "props": [
@@ -4942,6 +5035,36 @@
    ],
    "glam_apron": [
     "strap"
+   ],
+   "ww_denim_jumpsuit": [
+    "collar"
+   ],
+   "ww_chef_whites": [
+    "collar"
+   ],
+   "ww_harvest_set": [
+    "collar"
+   ],
+   "ww_cellar_vest": [
+    "collar"
+   ],
+   "hw_gingham_pj": [
+    "collar"
+   ],
+   "hw_short_waffle_robe": [
+    "strap"
+   ],
+   "hw_satin_long_pj": [
+    "collar"
+   ],
+   "dy_clear_hood_trench": [
+    "collar"
+   ],
+   "dy_summer_linen_set": [
+    "strap"
+   ],
+   "dy_autumn_suede": [
+    "collar"
    ]
   },
   "remove": {

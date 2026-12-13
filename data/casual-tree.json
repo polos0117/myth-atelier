@@ -416,6 +416,54 @@
    ]
   },
   {
+   "key": "pottery_studio",
+   "group": "studio",
+   "ko": "도예 공방",
+   "en": "a bright pottery studio — a potter's wheel with a low stool, a clay-dusted worktable, tall shelves of drying bowls and a wide window of daylight",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "everyday",
+    "work",
+    "homewear",
+    "retro"
+   ]
+  },
+  {
+   "key": "piano_room",
+   "group": "studio",
+   "ko": "피아노 연습실",
+   "en": "a quiet piano practice room — an upright piano with a padded bench, a music stand by the window, a soft rug on the floor and a shelf of scores",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "everyday",
+    "retro",
+    "homewear",
+    "evening"
+   ]
+  },
+  {
+   "key": "candle_workshop",
+   "group": "studio",
+   "ko": "향초 공방",
+   "en": "a cosy candle-making workshop — a long worktable with jars of wax, wicks and dried flowers, tall shelves of finished candles, stools and a sunny window",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "everyday",
+    "work",
+    "homewear",
+    "retro"
+   ]
+  },
+  {
    "key": "water_pool",
    "group": "water",
    "ko": "수영장",
@@ -515,6 +563,35 @@
    "outfits": [
     "swimwear",
     "evening"
+   ]
+  },
+  {
+   "key": "harbour_jetty",
+   "group": "water",
+   "ko": "항구 잔교",
+   "en": "a long timber jetty in a small harbour — mooring bollards to sit on, a waist-high rope rail, a ladder down to the water and small boats rocking alongside",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "everyday",
+    "retro"
+   ]
+  },
+  {
+   "key": "rock_pools",
+   "group": "water",
+   "ko": "갯바위 웅덩이",
+   "en": "a rocky shoreline at low tide — flat sun-warmed rocks to sit and lie on, clear shallow rock pools with shells and seaweed, and gentle waves beyond",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "swimwear",
+    "everyday",
+    "active"
    ]
   },
   {
@@ -1002,6 +1079,36 @@
    ]
   },
   {
+   "key": "planetarium",
+   "group": "evening",
+   "ko": "천문관 돔",
+   "en": "a planetarium dome with a starry sky projected across the ceiling — rows of reclining padded seats, a soft carpeted aisle with low step lights and a central star projector",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "everyday",
+    "evening",
+    "retro"
+   ]
+  },
+  {
+   "key": "wine_cellar",
+   "group": "evening",
+   "ko": "와인 셀러",
+   "en": "a vaulted stone wine cellar — racks of bottles up the walls, oak barrels, a tasting table with tall stools and warm lamplight on the brick arches",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "everyday",
+    "evening",
+    "retro"
+   ]
+  },
+  {
    "key": "travel_trail",
    "group": "travel",
    "ko": "숲길",
@@ -1147,6 +1254,95 @@
     "swimwear",
     "active",
     "bridal"
+   ]
+  },
+  {
+   "key": "lavender_field",
+   "group": "travel",
+   "ko": "라벤더 · 해바라기 들판",
+   "en": "a rolling lavender field edged with tall sunflowers — a weathered wooden bench, a low dry-stone wall and a narrow dirt path between the purple rows",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "everyday",
+    "retro",
+    "active"
+   ]
+  },
+  {
+   "key": "blossom_lane",
+   "group": "travel",
+   "ko": "벚꽃 길",
+   "en": "a long riverside lane under arching cherry blossom trees — petals drifting onto a wooden bench, a low stone railing and a short flight of steps down to the water",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "everyday",
+    "retro",
+    "traditional"
+   ]
+  },
+  {
+   "key": "ginkgo_avenue",
+   "group": "travel",
+   "ko": "노란 은행나무 길",
+   "en": "a wide avenue lined with golden ginkgo trees in autumn — fallen yellow leaves carpeting the pavement, a slatted bench, a low stone wall and an old lamppost",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "everyday",
+    "retro"
+   ]
+  },
+  {
+   "key": "orchard_pick",
+   "group": "travel",
+   "ko": "과수원 따기",
+   "en": "a sunny apple orchard at harvest — low branches heavy with fruit, a wooden picking ladder, stacked crates to sit on and a woven basket on the grass",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "everyday",
+    "active",
+    "work",
+    "retro"
+   ]
+  },
+  {
+   "key": "vineyard_rows",
+   "group": "travel",
+   "ko": "포도밭",
+   "en": "a sunlit hillside vineyard — long trellised rows heavy with grapes, a post-and-rail fence at waist height, an upturned barrel to sit on and a gravel path",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "everyday",
+    "retro",
+    "active"
+   ]
+  },
+  {
+   "key": "lighthouse_cliff",
+   "group": "travel",
+   "ko": "등대 절벽",
+   "en": "a grassy clifftop by a white lighthouse above the sea — a low stone wall at the edge, a wooden bench facing the water and worn steps to its door",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "everyday",
+    "retro"
    ]
   },
   {
@@ -1422,6 +1618,36 @@
    ]
   },
   {
+   "key": "record_shop",
+   "group": "street",
+   "ko": "레코드 가게",
+   "en": "a small record shop — wooden crates of records in plain colour-block sleeves, a listening counter with a turntable and a stool, and shelves up the wall",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "everyday",
+    "retro",
+    "subculture"
+   ]
+  },
+  {
+   "key": "vintage_shop",
+   "group": "street",
+   "ko": "빈티지 옷가게",
+   "en": "a cosy vintage clothing shop — packed rails of old coats and dresses, a tall standing mirror, a velvet armchair, a glass counter and a curtained fitting nook",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "everyday",
+    "retro",
+    "subculture"
+   ]
+  },
+  {
    "key": "night_livehouse",
    "group": "night",
    "ko": "라이브 하우스",
@@ -1432,6 +1658,21 @@
    "outfits": [
     "subculture",
     "everyday",
+    "retro"
+   ]
+  },
+  {
+   "key": "rooftop_cinema",
+   "group": "night",
+   "ko": "옥상 영화관",
+   "en": "a rooftop open-air cinema at night — rows of deck chairs and floor cushions, a large blank screen glowing with soft light, string lights and a low parapet",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "everyday",
+    "evening",
     "retro"
    ]
   },
@@ -2388,7 +2629,9 @@
     "night_livehouse",
     "!travel_dunes",
     "heritage_grove",
-    "dojo_training"
+    "dojo_training",
+    "rooftop_cinema",
+    "planetarium"
    ],
    "en": "resting on a seat for a moment, catching her breath",
    "seat": [
@@ -2418,7 +2661,11 @@
     "water_yacht",
     "water_infinity",
     "fx_retro_home",
-    "heritage_pass"
+    "heritage_pass",
+    "blossom_lane",
+    "ginkgo_avenue",
+    "lighthouse_cliff",
+    "harbour_jetty"
    ],
    "en": "looking out at the view, one hand resting on the nearest ledge"
   },
@@ -2446,7 +2693,8 @@
     "!arcade_photo",
     "!travel_cablecar",
     "heritage_ruin",
-    "heritage_grove"
+    "heritage_grove",
+    "planetarium"
    ],
    "en": "strolling through the place at an easy pace",
    "hands": "free"
@@ -2466,7 +2714,9 @@
     "myth_place",
     "fx_forest",
     "@heritage",
-    "!heritage_archive"
+    "!heritage_archive",
+    "harbour_jetty",
+    "rock_pools"
    ],
    "en": "taking a photo of the scenery with a small camera"
   },
@@ -2603,7 +2853,8 @@
     "travel_lodge",
     "myth_room",
     "travel_rural_station",
-    "work_library"
+    "work_library",
+    "piano_room"
    ],
    "en": "reading an unlettered book, one page about to turn"
   },
@@ -2625,7 +2876,8 @@
     "home_bedroom",
     "home_entry",
     "evening_hotel",
-    "stage_wedding"
+    "stage_wedding",
+    "vintage_shop"
    ],
    "en": "checking her outfit in a full-length mirror before going out",
    "hands": "free"
@@ -2715,7 +2967,11 @@
     "myth_market",
     "stage_festival",
     "work_library",
-    "heritage_shop"
+    "heritage_shop",
+    "record_shop",
+    "vintage_shop",
+    "wine_cellar",
+    "candle_workshop"
    ],
    "en": "browsing a shelf and pulling one item out for a closer look"
   },
@@ -2812,7 +3068,11 @@
     "studio_art",
     "travel_coast",
     "heritage_ruin",
-    "myth_field"
+    "myth_field",
+    "lavender_field",
+    "blossom_lane",
+    "ginkgo_avenue",
+    "lighthouse_cliff"
    ],
    "en": "sketching the scenery in a small notebook"
   },
@@ -2824,7 +3084,11 @@
     "street_park",
     "myth_field",
     "travel_lake",
-    "street_rooftop"
+    "street_rooftop",
+    "lavender_field",
+    "blossom_lane",
+    "orchard_pick",
+    "vineyard_rows"
    ],
    "en": "having a small picnic on a blanket with fruit and a basket",
    "seat": [
@@ -2893,7 +3157,8 @@
    "ko": "물레 돌리기",
    "family": "sit",
    "places": [
-    "studio_art"
+    "studio_art",
+    "pottery_studio"
    ],
    "en": "shaping clay on a pottery wheel, hands wet",
    "seat": [
@@ -2950,7 +3215,8 @@
    "places": [
     "water_beach",
     "travel_coast",
-    "travel_lake"
+    "travel_lake",
+    "rock_pools"
    ],
    "en": "walking along the water's edge, shallow water at her ankles",
    "hands": "free"
@@ -2975,7 +3241,8 @@
    "places": [
     "water_river",
     "travel_lake",
-    "water_pool"
+    "water_pool",
+    "harbour_jetty"
    ],
    "en": "sitting on the edge with her feet over the water",
    "seat": [
@@ -3330,7 +3597,8 @@
     "myth_inn",
     "water_pool",
     "water_resort",
-    "street_cafe"
+    "street_cafe",
+    "wine_cellar"
    ],
    "en": "perched at the counter lifting a coloured drink",
    "seat": [
@@ -3405,7 +3673,10 @@
     "water_yacht",
     "night_bar",
     "night_karaoke",
-    "fx_castle"
+    "fx_castle",
+    "vineyard_rows",
+    "rooftop_cinema",
+    "wine_cellar"
    ],
    "en": "raising a glass in a toast"
   },
@@ -3667,7 +3938,8 @@
    "places": [
     "travel_lake",
     "travel_trail",
-    "travel_coast"
+    "travel_coast",
+    "rock_pools"
    ],
    "en": "taking a water break on a flat rock",
    "seat": [
@@ -3682,7 +3954,8 @@
    "places": [
     "travel_lookout",
     "travel_coast",
-    "travel_lake"
+    "travel_lake",
+    "lighthouse_cliff"
    ],
    "en": "looking through compact binoculars"
   },
@@ -3866,7 +4139,8 @@
    "family": "stand",
    "places": [
     "fx_chapel",
-    "evening_hotel"
+    "evening_hotel",
+    "candle_workshop"
    ],
    "en": "lighting a row of candles"
   },
@@ -3894,7 +4168,9 @@
    "family": "stand",
    "places": [
     "street_grocery",
-    "street_market"
+    "street_market",
+    "orchard_pick",
+    "vineyard_rows"
    ],
    "en": "picking produce into a basket"
   },
@@ -3903,7 +4179,8 @@
    "ko": "계산대에서 받기",
    "family": "stand",
    "places": [
-    "street_grocery"
+    "street_grocery",
+    "record_shop"
    ],
    "en": "picking up a small parcel at the counter"
   },
@@ -3945,7 +4222,8 @@
    "family": "stand",
    "places": [
     "home_kitchen",
-    "street_shop"
+    "street_shop",
+    "pottery_studio"
    ],
    "en": "reaching up for a box on a high shelf"
   },
@@ -4049,7 +4327,8 @@
    "places": [
     "stage_festival",
     "street_park",
-    "fx_forest"
+    "fx_forest",
+    "lavender_field"
    ],
    "en": "weaving a crown of fresh flowers"
   },
@@ -4075,7 +4354,8 @@
    "places": [
     "home_living",
     "home_bedroom",
-    "street_park"
+    "street_park",
+    "piano_room"
    ],
    "en": "practising a small acoustic instrument"
   },
@@ -4116,7 +4396,8 @@
    "places": [
     "water_river",
     "travel_lake",
-    "travel_coast"
+    "travel_coast",
+    "harbour_jetty"
    ],
    "en": "casting a fishing line from the water's edge, a tackle box at her feet"
   },
@@ -4910,6 +5191,38 @@
      "ko": "물감 묻은 셔츠",
      "en": "a paint-splattered oversized shirt over shorts",
      "low": true
+    },
+    {
+     "key": "dy_hooded_rain",
+     "ko": "후드 레인재킷 + 니트 미니",
+     "en": "a hooded rain jacket over a fitted knit mini dress, with glossy rain boots"
+    },
+    {
+     "key": "dy_clear_hood_trench",
+     "ko": "투명 후드 트렌치",
+     "en": "a clear-hooded trench coat belted over a short shirt dress, with ankle rain boots"
+    },
+    {
+     "key": "dy_spring_blouse",
+     "ko": "봄 — 퍼프 블라우스 + 플리츠 스커트",
+     "en": "a spring look — a puff-sleeve blouse tucked into a pleated midi skirt, a cropped cardigan over the shoulders and ballet flats",
+     "low": true
+    },
+    {
+     "key": "dy_summer_linen_set",
+     "ko": "여름 — 린넨 캐미 + 린넨 쇼츠",
+     "en": "a summer look — a cropped linen camisole top with matching high-waisted linen shorts and woven sandals",
+     "low": true
+    },
+    {
+     "key": "dy_autumn_suede",
+     "ko": "가을 — 스웨이드 재킷 + 니트 원피스",
+     "en": "an autumn look — a cropped suede jacket over a fitted ribbed knit dress with knee-high boots"
+    },
+    {
+     "key": "dy_winter_puffer",
+     "ko": "겨울 — 크롭 패딩 + 울 스커트",
+     "en": "a winter look — a cropped puffer jacket over a snug turtleneck sweater, a short wool skirt, thick tights and shearling boots"
     }
    ],
    "en": "everyday clothes that suit the place and activity"
@@ -5006,6 +5319,40 @@
      "ko": "오버사이즈 티 + 쇼츠",
      "en": "an oversized tee and shorts",
      "low": true
+    },
+    {
+     "key": "hw_gingham_pj",
+     "ko": "깅엄 파자마 셋",
+     "en": "a short gingham pyjama set of a cropped button top and frilled shorts",
+     "low": true
+    },
+    {
+     "key": "hw_cable_lounge",
+     "ko": "케이블 니트 라운지 셋",
+     "en": "a soft cable-knit lounge set of a cropped cardigan and matching knit shorts, with knee socks",
+     "low": true
+    },
+    {
+     "key": "hw_short_waffle_robe",
+     "ko": "짧은 와플 로브 + 캐미솔",
+     "en": "a short waffle-cotton robe tied at the waist over a ribbed camisole",
+     "low": true
+    },
+    {
+     "key": "hw_satin_long_pj",
+     "ko": "긴 새틴 파자마",
+     "en": "long satin pyjamas of a button shirt and wide trousers, piped in a contrast colour"
+    },
+    {
+     "key": "hw_slouch_sweater_dress",
+     "ko": "슬라우치 니트 원피스 + 수면 양말",
+     "en": "an oversized slouchy knit sweater dress slipping off one shoulder, with fluffy bed socks",
+     "low": true
+    },
+    {
+     "key": "hw_jersey_wrap_lounge",
+     "ko": "저지 랩 라운지 셋",
+     "en": "a fitted jersey lounge set of a long-sleeve wrap top and matching flared lounge trousers"
     }
    ],
    "en": "soft homewear or loungewear"
@@ -6440,6 +6787,46 @@
      "key": "glam_apron",
      "ko": "글래머 앞치마 룩",
      "en": "a sleek fitted wrap dress under a crisp short apron"
+    },
+    {
+     "key": "ww_potter_apron",
+     "ko": "도예 앞치마 + 크롭 니트",
+     "en": "a clay-streaked canvas potter's apron over a cropped ribbed knit top and high-waisted wide trousers, sleeves pushed up"
+    },
+    {
+     "key": "ww_denim_jumpsuit",
+     "ko": "벨트 데님 작업 점프수트",
+     "en": "a fitted short-sleeve denim work jumpsuit, unzipped a little at the collar, with a wide canvas belt and work boots"
+    },
+    {
+     "key": "ww_barista_apron",
+     "ko": "바리스타 앞치마",
+     "en": "a fitted black tee tucked into high-waisted jeans under a short denim barista apron with leather straps, sleeves rolled and white sneakers"
+    },
+    {
+     "key": "ww_chef_whites",
+     "ko": "몸에 맞는 셰프 화이트",
+     "en": "fitted chef whites — a double-breasted chef jacket cinched by a short bistro apron over slim black trousers, sleeves rolled"
+    },
+    {
+     "key": "ww_florist_apron",
+     "ko": "플로리스트 앞치마",
+     "en": "a long waxed-canvas florist apron over a fitted knit top and a slim midi skirt, pruning shears tucked in the pocket"
+    },
+    {
+     "key": "ww_fitted_scrubs",
+     "ko": "몸에 맞는 스크럽",
+     "en": "fitted scrubs — a v-neck scrub top tucked into slim jogger scrub trousers, a short cardigan over it and clean white trainers"
+    },
+    {
+     "key": "ww_harvest_set",
+     "ko": "과수원 작업복",
+     "en": "an orchard harvest look — a cropped gingham shirt knotted at the waist, high-waisted work shorts, a canvas picking apron and rubber boots"
+    },
+    {
+     "key": "ww_cellar_vest",
+     "ko": "셀러 조끼 + 롱 앞치마",
+     "en": "a cellar hand's look — a fitted waistcoat over a crisp shirt with rolled sleeves, a long black waist apron and slim trousers"
     }
    ]
   }
