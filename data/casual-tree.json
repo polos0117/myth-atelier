@@ -248,6 +248,23 @@
    ]
   },
   {
+   "key": "skylight_attic",
+   "group": "home",
+   "ko": "천창 다락 침실",
+   "en": "a cosy attic bedroom under a sloped ceiling — a large skylight window above a low bed piled with quilts, wooden beams, a floor cushion and a small bookshelf under the eaves",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "homewear",
+    "everyday",
+    "lingerie",
+    "retro"
+   ],
+   "start_median": true
+  },
+  {
    "key": "street_alley",
    "group": "street",
    "ko": "골목",
@@ -429,7 +446,8 @@
     "work",
     "homewear",
     "retro"
-   ]
+   ],
+   "start_median": true
   },
   {
    "key": "piano_room",
@@ -445,7 +463,8 @@
     "retro",
     "homewear",
     "evening"
-   ]
+   ],
+   "start_median": true
   },
   {
    "key": "candle_workshop",
@@ -461,7 +480,8 @@
     "work",
     "homewear",
     "retro"
-   ]
+   ],
+   "start_median": true
   },
   {
    "key": "water_pool",
@@ -577,7 +597,8 @@
    "outfits": [
     "everyday",
     "retro"
-   ]
+   ],
+   "start_median": true
   },
   {
    "key": "rock_pools",
@@ -592,7 +613,24 @@
     "swimwear",
     "everyday",
     "active"
-   ]
+   ],
+   "start_median": true
+  },
+  {
+   "key": "sea_cave_skylight",
+   "group": "water",
+   "ko": "천장 뚫린 해식동굴",
+   "en": "a sea cave with a round opening in its rock ceiling — a shaft of sunlight falling onto a clear turquoise pool, flat wet rocks around the edge and the sea glinting through the cave mouth",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "swimwear",
+    "everyday",
+    "active"
+   ],
+   "start_median": true
   },
   {
    "key": "spa_onsen",
@@ -1091,7 +1129,8 @@
     "everyday",
     "evening",
     "retro"
-   ]
+   ],
+   "start_median": true
   },
   {
    "key": "wine_cellar",
@@ -1106,7 +1145,8 @@
     "everyday",
     "evening",
     "retro"
-   ]
+   ],
+   "start_median": true
   },
   {
    "key": "travel_trail",
@@ -1269,7 +1309,8 @@
     "everyday",
     "retro",
     "active"
-   ]
+   ],
+   "start_median": true
   },
   {
    "key": "blossom_lane",
@@ -1284,7 +1325,8 @@
     "everyday",
     "retro",
     "traditional"
-   ]
+   ],
+   "start_median": true
   },
   {
    "key": "ginkgo_avenue",
@@ -1298,7 +1340,8 @@
    "outfits": [
     "everyday",
     "retro"
-   ]
+   ],
+   "start_median": true
   },
   {
    "key": "orchard_pick",
@@ -1314,7 +1357,8 @@
     "active",
     "work",
     "retro"
-   ]
+   ],
+   "start_median": true
   },
   {
    "key": "vineyard_rows",
@@ -1329,7 +1373,8 @@
     "everyday",
     "retro",
     "active"
-   ]
+   ],
+   "start_median": true
   },
   {
    "key": "lighthouse_cliff",
@@ -1343,7 +1388,23 @@
    "outfits": [
     "everyday",
     "retro"
-   ]
+   ],
+   "start_median": true
+  },
+  {
+   "key": "lighthouse_stair",
+   "group": "travel",
+   "ko": "등대 나선 계단",
+   "en": "inside a tall lighthouse tower — a white-painted iron spiral staircase winding up the round stone wall, a brass handrail, small deep-set windows letting in slanting sea light and a landing with a narrow bench",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "everyday",
+    "retro"
+   ],
+   "start_median": true
   },
   {
    "key": "myth_place",
@@ -1630,7 +1691,8 @@
     "everyday",
     "retro",
     "subculture"
-   ]
+   ],
+   "start_median": true
   },
   {
    "key": "vintage_shop",
@@ -1645,7 +1707,8 @@
     "everyday",
     "retro",
     "subculture"
-   ]
+   ],
+   "start_median": true
   },
   {
    "key": "night_livehouse",
@@ -1674,7 +1737,8 @@
     "everyday",
     "evening",
     "retro"
-   ]
+   ],
+   "start_median": true
   },
   {
    "key": "stage_open_air",
@@ -1703,6 +1767,23 @@
     "evening",
     "everyday"
    ]
+  },
+  {
+   "key": "conductor_podium",
+   "group": "stage",
+   "ko": "지휘대",
+   "en": "a concert hall stage seen from the conductor's podium — a low railed podium with a score stand, the semicircle of empty orchestra chairs and music stands, warm stage lights and rows of red seats beyond",
+   "eras": [
+    "now",
+    "heritage"
+   ],
+   "outfits": [
+    "evening",
+    "everyday",
+    "retro",
+    "editorial"
+   ],
+   "start_median": true
   },
   {
    "key": "sports_range",
@@ -2665,7 +2746,8 @@
     "blossom_lane",
     "ginkgo_avenue",
     "lighthouse_cliff",
-    "harbour_jetty"
+    "harbour_jetty",
+    "lighthouse_stair"
    ],
    "en": "looking out at the view, one hand resting on the nearest ledge"
   },
@@ -2854,7 +2936,8 @@
     "myth_room",
     "travel_rural_station",
     "work_library",
-    "piano_room"
+    "piano_room",
+    "skylight_attic"
    ],
    "en": "reading an unlettered book, one page about to turn"
   },
@@ -2904,7 +2987,8 @@
    "family": "sit",
    "places": [
     "home_bedroom",
-    "evening_hotel"
+    "evening_hotel",
+    "skylight_attic"
    ],
    "en": "sitting up in bed with a breakfast tray across her lap",
    "outfits": [
@@ -3052,7 +3136,8 @@
    "places": [
     "street_rooftop",
     "myth_roof",
-    "fx_observatory"
+    "fx_observatory",
+    "skylight_attic"
    ],
    "en": "adjusting a small telescope to look at the stars"
   },
@@ -3175,7 +3260,8 @@
     "water_waterfall",
     "water_infinity",
     "myth_bath",
-    "travel_lake"
+    "travel_lake",
+    "sea_cave_skylight"
    ],
    "en": "swimming breaststroke, her head and shoulders above the water",
    "outfits": [
@@ -3216,7 +3302,8 @@
     "water_beach",
     "travel_coast",
     "travel_lake",
-    "rock_pools"
+    "rock_pools",
+    "sea_cave_skylight"
    ],
    "en": "walking along the water's edge, shallow water at her ankles",
    "hands": "free"
@@ -3747,7 +3834,8 @@
     "stage_dance",
     "fx_starstage",
     "fx_circus",
-    "night_livehouse"
+    "night_livehouse",
+    "conductor_podium"
    ],
    "en": "mid-step of a stage dance, fabric flaring",
    "prefer": [
@@ -3939,7 +4027,8 @@
     "travel_lake",
     "travel_trail",
     "travel_coast",
-    "rock_pools"
+    "rock_pools",
+    "sea_cave_skylight"
    ],
    "en": "taking a water break on a flat rock",
    "seat": [
@@ -4268,7 +4357,8 @@
    "places": [
     "home_entry",
     "street_station",
-    "evening_opera"
+    "evening_opera",
+    "lighthouse_stair"
    ],
    "en": "pausing on a stair landing, one hand on the railing"
   },
@@ -4355,7 +4445,8 @@
     "home_living",
     "home_bedroom",
     "street_park",
-    "piano_room"
+    "piano_room",
+    "conductor_podium"
    ],
    "en": "practising a small acoustic instrument"
   },
@@ -5195,34 +5286,54 @@
     {
      "key": "dy_hooded_rain",
      "ko": "후드 레인재킷 + 니트 미니",
-     "en": "a hooded rain jacket over a fitted knit mini dress, with glossy rain boots"
+     "en": "a hooded rain jacket over a fitted knit mini dress, with glossy rain boots",
+     "start_median": true
     },
     {
      "key": "dy_clear_hood_trench",
      "ko": "투명 후드 트렌치",
-     "en": "a clear-hooded trench coat belted over a short shirt dress, with ankle rain boots"
+     "en": "a clear-hooded trench coat belted over a short shirt dress, with ankle rain boots",
+     "start_median": true
     },
     {
      "key": "dy_spring_blouse",
      "ko": "봄 — 퍼프 블라우스 + 플리츠 스커트",
      "en": "a spring look — a puff-sleeve blouse tucked into a pleated midi skirt, a cropped cardigan over the shoulders and ballet flats",
-     "low": true
+     "low": true,
+     "start_median": true
     },
     {
      "key": "dy_summer_linen_set",
      "ko": "여름 — 린넨 캐미 + 린넨 쇼츠",
      "en": "a summer look — a cropped linen camisole top with matching high-waisted linen shorts and woven sandals",
-     "low": true
+     "low": true,
+     "start_median": true
     },
     {
      "key": "dy_autumn_suede",
      "ko": "가을 — 스웨이드 재킷 + 니트 원피스",
-     "en": "an autumn look — a cropped suede jacket over a fitted ribbed knit dress with knee-high boots"
+     "en": "an autumn look — a cropped suede jacket over a fitted ribbed knit dress with knee-high boots",
+     "start_median": true
     },
     {
      "key": "dy_winter_puffer",
      "ko": "겨울 — 크롭 패딩 + 울 스커트",
-     "en": "a winter look — a cropped puffer jacket over a snug turtleneck sweater, a short wool skirt, thick tights and shearling boots"
+     "en": "a winter look — a cropped puffer jacket over a snug turtleneck sweater, a short wool skirt, thick tights and shearling boots",
+     "start_median": true
+    },
+    {
+     "key": "dy_bubble_skirt_jacket",
+     "ko": "벌룬 미니스커트 + 짧은 재킷",
+     "en": "a puffed bubble-hem mini skirt with a cropped boxy short jacket over a fitted ribbed knit top",
+     "low": true,
+     "start_median": true
+    },
+    {
+     "key": "dy_culotte_vest",
+     "ko": "퀼로트 + 조끼",
+     "en": "wide cropped culottes with a fitted buttoned waistcoat worn on its own over bare arms, a thin belt at the waist",
+     "low": true,
+     "start_median": true
     }
    ],
    "en": "everyday clothes that suit the place and activity"
@@ -5324,35 +5435,41 @@
      "key": "hw_gingham_pj",
      "ko": "깅엄 파자마 셋",
      "en": "a short gingham pyjama set of a cropped button top and frilled shorts",
-     "low": true
+     "low": true,
+     "start_median": true
     },
     {
      "key": "hw_cable_lounge",
      "ko": "케이블 니트 라운지 셋",
      "en": "a soft cable-knit lounge set of a cropped cardigan and matching knit shorts, with knee socks",
-     "low": true
+     "low": true,
+     "start_median": true
     },
     {
      "key": "hw_short_waffle_robe",
      "ko": "짧은 와플 로브 + 캐미솔",
      "en": "a short waffle-cotton robe tied at the waist over a ribbed camisole",
-     "low": true
+     "low": true,
+     "start_median": true
     },
     {
      "key": "hw_satin_long_pj",
      "ko": "긴 새틴 파자마",
-     "en": "long satin pyjamas of a button shirt and wide trousers, piped in a contrast colour"
+     "en": "long satin pyjamas of a button shirt and wide trousers, piped in a contrast colour",
+     "start_median": true
     },
     {
      "key": "hw_slouch_sweater_dress",
      "ko": "슬라우치 니트 원피스 + 수면 양말",
      "en": "an oversized slouchy knit sweater dress slipping off one shoulder, with fluffy bed socks",
-     "low": true
+     "low": true,
+     "start_median": true
     },
     {
      "key": "hw_jersey_wrap_lounge",
      "ko": "저지 랩 라운지 셋",
-     "en": "a fitted jersey lounge set of a long-sleeve wrap top and matching flared lounge trousers"
+     "en": "a fitted jersey lounge set of a long-sleeve wrap top and matching flared lounge trousers",
+     "start_median": true
     }
    ],
    "en": "soft homewear or loungewear"
@@ -5509,6 +5626,12 @@
      "ko": "앞 끈 코르셋",
      "en": "a front-lacing corset over matching high-waisted bottoms",
      "low": true
+    },
+    {
+     "key": "lg_bralette_bloomers",
+     "ko": "브라렛 + 벌룬 블루머",
+     "en": "a lace-trimmed soft bralette with gathered balloon bloomer shorts tied with ribbons above the knees",
+     "start_median": true
     }
    ],
    "en": "tasteful lingerie-inspired fashion, fully opaque and securely fitted, with full intimate coverage"
@@ -5647,6 +5770,24 @@
      "ko": "스포티 비키니",
      "en": "a sporty bikini with a crop top and boy-cut bottoms",
      "low": true
+    },
+    {
+     "key": "sw_puff_balconette",
+     "ko": "퍼프소매 발코넷 비키니",
+     "en": "a balconette bikini with little puffed off-shoulder sleeves and ruffled high-cut briefs",
+     "start_median": true
+    },
+    {
+     "key": "sw_flare_tankini",
+     "ko": "플레어 탱키니",
+     "en": "a flared babydoll tankini top that swings loose above high-waisted bikini briefs",
+     "start_median": true
+    },
+    {
+     "key": "sw_one_sleeve_surf",
+     "ko": "한쪽 긴소매 서핑 비키니",
+     "en": "a one-shoulder surf bikini top with a single long fitted sleeve and a short front zip, paired with high-cut briefs",
+     "start_median": true
     }
    ],
    "en": "modern swimwear, fully lined and secure during movement"
@@ -5787,6 +5928,12 @@
      "key": "dogi_practice",
      "ko": "수련복",
      "en": "a white martial-arts practice uniform with a cloth belt"
+    },
+    {
+     "key": "ac_kneeskin_race",
+     "ko": "무릎길이 경영 수영복",
+     "en": "a sleek knee-length racing swimsuit with a high open back and narrow racer straps, a silicone swim cap tucked at her hip",
+     "start_median": true
     }
    ],
    "en": "activewear made for the activity"
@@ -5865,6 +6012,12 @@
      "ko": "컷아웃 미니",
      "en": "a cut-out mini dress",
      "low": true
+    },
+    {
+     "key": "ev_bell_bolero_longline",
+     "ko": "벨소매 볼레로 + 롱라인 브라 톱",
+     "en": "a cropped bell-sleeve chiffon bolero over a longline satin bra top and a high-waisted fluid maxi skirt",
+     "start_median": true
     }
    ],
    "en": "an evening dress or night-out outfit"
@@ -6712,6 +6865,13 @@
      "ko": "Y2K 로우라이즈",
      "en": "a Y2K low-rise mini skirt, a butterfly halter top and platform sandals",
      "low": true
+    },
+    {
+     "key": "rt_pannier_corset",
+     "ko": "파니에 코르셋 드레스",
+     "en": "a laced boned corset bodice over a short skirt puffed wide at the hips by side panniers, lace-edged stockings",
+     "low": true,
+     "start_median": true
     }
    ],
    "en": "a period look from a past decade"
@@ -6791,42 +6951,57 @@
     {
      "key": "ww_potter_apron",
      "ko": "도예 앞치마 + 크롭 니트",
-     "en": "a clay-streaked canvas potter's apron over a cropped ribbed knit top and high-waisted wide trousers, sleeves pushed up"
+     "en": "a clay-streaked canvas potter's apron over a cropped ribbed knit top and high-waisted wide trousers, sleeves pushed up",
+     "start_median": true
     },
     {
      "key": "ww_denim_jumpsuit",
      "ko": "벨트 데님 작업 점프수트",
-     "en": "a fitted short-sleeve denim work jumpsuit, unzipped a little at the collar, with a wide canvas belt and work boots"
+     "en": "a fitted short-sleeve denim work jumpsuit, unzipped a little at the collar, with a wide canvas belt and work boots",
+     "start_median": true
     },
     {
      "key": "ww_barista_apron",
      "ko": "바리스타 앞치마",
-     "en": "a fitted black tee tucked into high-waisted jeans under a short denim barista apron with leather straps, sleeves rolled and white sneakers"
+     "en": "a fitted black tee tucked into high-waisted jeans under a short denim barista apron with leather straps, sleeves rolled and white sneakers",
+     "start_median": true
     },
     {
      "key": "ww_chef_whites",
      "ko": "몸에 맞는 셰프 화이트",
-     "en": "fitted chef whites — a double-breasted chef jacket cinched by a short bistro apron over slim black trousers, sleeves rolled"
+     "en": "fitted chef whites — a double-breasted chef jacket cinched by a short bistro apron over slim black trousers, sleeves rolled",
+     "start_median": true
     },
     {
      "key": "ww_florist_apron",
      "ko": "플로리스트 앞치마",
-     "en": "a long waxed-canvas florist apron over a fitted knit top and a slim midi skirt, pruning shears tucked in the pocket"
+     "en": "a long waxed-canvas florist apron over a fitted knit top and a slim midi skirt, pruning shears tucked in the pocket",
+     "start_median": true
     },
     {
      "key": "ww_fitted_scrubs",
      "ko": "몸에 맞는 스크럽",
-     "en": "fitted scrubs — a v-neck scrub top tucked into slim jogger scrub trousers, a short cardigan over it and clean white trainers"
+     "en": "fitted scrubs — a v-neck scrub top tucked into slim jogger scrub trousers, a short cardigan over it and clean white trainers",
+     "start_median": true
     },
     {
      "key": "ww_harvest_set",
      "ko": "과수원 작업복",
-     "en": "an orchard harvest look — a cropped gingham shirt knotted at the waist, high-waisted work shorts, a canvas picking apron and rubber boots"
+     "en": "an orchard harvest look — a cropped gingham shirt knotted at the waist, high-waisted work shorts, a canvas picking apron and rubber boots",
+     "start_median": true
     },
     {
      "key": "ww_cellar_vest",
      "ko": "셀러 조끼 + 롱 앞치마",
-     "en": "a cellar hand's look — a fitted waistcoat over a crisp shirt with rolled sleeves, a long black waist apron and slim trousers"
+     "en": "a cellar hand's look — a fitted waistcoat over a crisp shirt with rolled sleeves, a long black waist apron and slim trousers",
+     "start_median": true
+    },
+    {
+     "key": "ww_balloon_suspenders",
+     "ko": "멜빵 벌룬 작업 바지",
+     "en": "balloon-leg canvas work trousers held up by suspenders over a cropped ribbed tank top, the cuffs gathered at the ankles",
+     "low": true,
+     "start_median": true
     }
    ]
   }

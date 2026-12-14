@@ -2031,6 +2031,28 @@
    "table",
    "wall",
    "floor"
+  ],
+  "lighthouse_stair": [
+   "wall",
+   "rail_waist",
+   "chair"
+  ],
+  "sea_cave_skylight": [
+   "edge",
+   "floor",
+   "wall",
+   "lie",
+   "water",
+   "shallow_water"
+  ],
+  "skylight_attic": [
+   "lie",
+   "floor",
+   "wall"
+  ],
+  "conductor_podium": [
+   "rail_waist",
+   "floor"
   ]
  },
  "props": [
@@ -5065,6 +5087,12 @@
    ],
    "dy_autumn_suede": [
     "collar"
+   ],
+   "ac_kneeskin_race": [
+    "strap"
+   ],
+   "lg_bralette_bloomers": [
+    "strap"
    ]
   },
   "remove": {
