@@ -5334,6 +5334,18 @@
      "en": "wide cropped culottes with a fitted buttoned waistcoat worn on its own over bare arms, a thin belt at the waist",
      "low": true,
      "start_median": true
+    },
+    {
+     "key": "dy_leopard_fur_jacket",
+     "ko": "레오파드 퍼 크롭 재킷",
+     "en": "a cropped leopard-print faux-fur jacket over a fitted black turtleneck, high-waisted jeans and ankle boots",
+     "start_median": true
+    },
+    {
+     "key": "dy_tiger_cardigan",
+     "ko": "타이거 무늬 니트 가디건",
+     "en": "a tiger-stripe intarsia knit cardigan buttoned over a black lace camisole, with a leather mini skirt",
+     "start_median": true
     }
    ],
    "en": "everyday clothes that suit the place and activity"
@@ -5632,6 +5644,12 @@
      "ko": "브라렛 + 벌룬 블루머",
      "en": "a lace-trimmed soft bralette with gathered balloon bloomer shorts tied with ribbons above the knees",
      "start_median": true
+    },
+    {
+     "key": "lg_leopard_satin_set",
+     "ko": "레오파드 새틴 브라렛 세트",
+     "en": "a leopard-print satin bralette with matching high-waisted briefs under an open sheer black robe",
+     "start_median": true
     }
    ],
    "en": "tasteful lingerie-inspired fashion, fully opaque and securely fitted, with full intimate coverage"
@@ -5787,6 +5805,12 @@
      "key": "sw_one_sleeve_surf",
      "ko": "한쪽 긴소매 서핑 비키니",
      "en": "a one-shoulder surf bikini top with a single long fitted sleeve and a short front zip, paired with high-cut briefs",
+     "start_median": true
+    },
+    {
+     "key": "sw_leopard_bikini",
+     "ko": "레오파드 트라이앵글 비키니",
+     "en": "a leopard-print triangle bikini with a sheer black sarong tied low at the hip",
      "start_median": true
     }
    ],
@@ -6017,6 +6041,18 @@
      "key": "ev_bell_bolero_longline",
      "ko": "벨소매 볼레로 + 롱라인 브라 톱",
      "en": "a cropped bell-sleeve chiffon bolero over a longline satin bra top and a high-waisted fluid maxi skirt",
+     "start_median": true
+    },
+    {
+     "key": "ev_leopard_fur_coat",
+     "ko": "레오파드 페이크 퍼 롱코트 · 새틴 슬립",
+     "en": "a long leopard-print faux-fur coat worn open over a black satin slip dress, with pointed heels",
+     "start_median": true
+    },
+    {
+     "key": "ev_python_slit_gown",
+     "ko": "파이톤 무늬 슬릿 드레스",
+     "en": "a python-print satin slip gown in black and silver with a cowl neckline and a high leg slit",
      "start_median": true
     }
    ],
@@ -6405,6 +6441,12 @@
      "key": "visual_kei",
      "ko": "비주얼계",
      "en": "visual kei — a dramatic black-and-silver layered stage outfit with lace cuffs"
+    },
+    {
+     "key": "sc_cow_fur_y2k",
+     "ko": "카우 프린트 퍼 재킷 Y2K",
+     "en": "a Y2K look — a cropped black-and-white cow-print faux-fur jacket over a glossy vinyl bra top, a pleated mini skirt and platform boots",
+     "start_median": true
     }
    ],
    "en": "a subculture street look"
@@ -6705,6 +6747,19 @@
      "key": "retro_jumpsuit",
      "ko": "레트로 퓨처 점프수트",
      "en": "a sleek retro-futurist jumpsuit with vintage trim"
+    },
+    {
+     "key": "ed_zebra_pencil",
+     "ko": "지브라 가죽 펜슬 스커트",
+     "en": "a zebra-print leather pencil skirt with a sleek black long-sleeved bodysuit and sculptural heels",
+     "low": true,
+     "start_median": true
+    },
+    {
+     "key": "ed_mink_leather",
+     "ko": "롱 페이크 밍크 코트 · 가죽 팬츠",
+     "en": "a long chocolate faux-mink coat over a black turtleneck bodysuit and slim leather trousers",
+     "start_median": true
     }
    ],
    "en": "an editorial couture look whose cut and tailoring read clearly"
@@ -6871,6 +6926,12 @@
      "ko": "파니에 코르셋 드레스",
      "en": "a laced boned corset bodice over a short skirt puffed wide at the hips by side panniers, lace-edged stockings",
      "low": true,
+     "start_median": true
+    },
+    {
+     "key": "rt_leopard_swing_coat",
+     "ko": "60년대 레오파드 퍼 스윙코트",
+     "en": "a 1960s leopard-print faux-fur swing coat over a black shift dress, with a pillbox hat and kitten heels",
      "start_median": true
     }
    ],
